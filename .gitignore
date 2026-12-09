@@ -1,5 +1,8 @@
+# Raw unoptimized source media and personal files (never deploy)
 /img/
 /profile/
-*.heic
-*.zip
-*.log
+.hallmark/
+.agents/
+/tests/
+.DS_Store
+Thumbs.db
