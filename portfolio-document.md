@@ -10,7 +10,7 @@
 - **Phone:** +91 9952721473
 - **Email:** [muazahsan.p@gmail.com](mailto:muazahsan.p@gmail.com)
 - **Location:** Tamil Nadu, India
-- **LinkedIn:** [linkedin.com/in/muazahsan](https://linkedin.com/in/muazahsan)
+- **LinkedIn:** [linkedin.com/in/muaz-ahsan-b01012252](https://www.linkedin.com/in/muaz-ahsan-b01012252/)
 - **GitHub:** [github.com/muazahsan](https://github.com/muazahsan)
 - **Patent:** Published Indian Patent Applicant (Adaptive Custom Lighting System)
 
